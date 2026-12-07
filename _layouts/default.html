@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ site.description }}">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+{% if page.dir == '/fotonari/' %}<link rel="icon" href="{{ '/assets/fotonari-icon.png' | relative_url }}">{% endif %}
+</head>
+<body class="{% if page.dir == '/fotonari/' %}fotonari{% else %}top{% endif %}">
+<header>
+  <div class="wrap">
+    <a class="site" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    {% if page.dir == '/fotonari/' %}
+    <a class="app" href="{{ '/fotonari/' | relative_url }}">
+      <img src="{{ '/assets/fotonari-icon.png' | relative_url }}" alt="" width="56" height="56">
+      <span>ふぉとなり</span>
+    </a>
+    <nav>
+      <a href="{{ '/fotonari/' | relative_url }}"{% if page.name == 'index.md' %} aria-current="page"{% endif %}>アプリ紹介</a>
+      <a href="{{ '/fotonari/privacy.html' | relative_url }}"{% if page.name == 'privacy.md' %} aria-current="page"{% endif %}>プライバシー</a>
+      <a href="{{ '/fotonari/support.html' | relative_url }}"{% if page.name == 'support.md' %} aria-current="page"{% endif %}>お問い合わせ</a>
+    </nav>
+    {% endif %}
+  </div>
+</header>
+<main class="wrap">
+{{ content }}
+</main>
+<footer class="wrap">© YUKI KAWAI</footer>
+</body>
+</html>

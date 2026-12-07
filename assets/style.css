@@ -1,0 +1,32 @@
+:root { --primary:#00873c; --soft:#e6f3ec; --text:#1d2420; --sub:#56615a; --surface:#f4f7f5; --border:#dde4e0; --yellow:#ffd23f; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--surface); color:var(--text); font:16px/1.8 -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI", Meiryo, sans-serif; overflow-wrap:anywhere; }
+.wrap { max-width:720px; margin:0 auto; padding:0 20px; }
+a { color:var(--primary); }
+header { padding:16px 0; }
+header .site { font-size:13px; text-decoration:none; color:var(--sub); }
+.fotonari header { background:linear-gradient(#00a04a, #00873c); color:#fff; }
+.fotonari header .site { color:#fff; opacity:.85; }
+.app { display:flex; align-items:center; justify-content:center; gap:14px; margin:12px 0 16px; color:#fff; text-decoration:none; font-size:26px; font-weight:700; }
+.app img { border-radius:13px; box-shadow:0 4px 14px rgba(0,0,0,.25); }
+nav { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; }
+nav a { color:#fff; text-decoration:none; font-size:14px; padding:4px 14px; border:1px solid rgba(255,255,255,.6); border-radius:999px; }
+nav a[aria-current] { background:#fff; color:var(--primary); font-weight:700; border-color:#fff; }
+
+main.wrap { max-width:680px; margin-top:24px; background:#fff; border:1px solid var(--border); border-radius:18px; padding:28px 24px; }
+@media (max-width:720px) { main.wrap { margin:16px 12px 0; padding:22px 18px; } }
+h1 { font-size:22px; line-height:1.5; margin:0 0 20px; }
+h2 { font-size:18px; line-height:1.5; margin:32px 0 12px; padding-left:10px; border-left:4px solid var(--primary); }
+h3 { font-size:16px; line-height:1.6; margin:20px 0 6px; padding:8px 12px; background:var(--soft); border-radius:10px; }
+ul { padding-left:1.3em; }
+li::marker { color:var(--primary); }
+footer { text-align:center; color:var(--sub); font-size:12px; padding-top:24px; padding-bottom:32px; }
+.lead { text-align:center; }
+.lead h1 { font-size:26px; margin-bottom:12px; }
+.lead h1 span { display:inline-block; box-shadow:inset 0 -0.3em var(--yellow); }
+.shots { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:24px 0; }
+.shots img { width:100%; height:auto; border-radius:12px; display:block; }
+.points { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+.card { background:var(--surface); border-radius:12px; padding:14px 16px; }
+.card strong { display:block; color:var(--primary); }
+.card a { margin-right:14px; display:inline-block; }
