@@ -30,3 +30,4 @@ footer { text-align:center; color:var(--sub); font-size:12px; padding-top:24px; 
 .card { background:var(--surface); border-radius:12px; padding:14px 16px; }
 .card strong { display:block; color:var(--primary); }
 .card a { margin-right:14px; display:inline-block; }
+.top header { display:none; }
