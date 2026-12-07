@@ -1,4 +1,4 @@
-# kawai-solodev のアプリ
+# YUKI KAWAI のアプリ
 
 個人で作っている iPhone アプリのページです。
 
