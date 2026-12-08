@@ -10,9 +10,9 @@ title: ふぉとなり
 </div>
 
 <div class="shots">
-<img src="../assets/fotonari-1.jpg" alt="直す写真をタップして選ぶ画面">
-<img src="../assets/fotonari-2.jpg" alt="写真を長押しして、となりへ動かす画面">
-<img src="../assets/fotonari-3.jpg" alt="スライダーで日時を細かく調整する画面">
+<a href="../assets/fotonari-1-large.jpg"><img src="../assets/fotonari-1.jpg" alt="直す写真をタップして選ぶ画面"></a>
+<a href="../assets/fotonari-2-large.jpg"><img src="../assets/fotonari-2.jpg" alt="写真を長押しして、となりへ動かす画面"></a>
+<a href="../assets/fotonari-3-large.jpg"><img src="../assets/fotonari-3.jpg" alt="スライダーで日時を細かく調整する画面"></a>
 </div>
 
 <div class="points">

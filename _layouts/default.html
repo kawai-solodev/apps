@@ -29,5 +29,17 @@
 {{ content }}
 </main>
 <footer class="wrap">© YUKI KAWAI</footer>
+<dialog class="zoom"><img src="" alt=""></dialog>
+<script>
+const zoom = document.querySelector('.zoom');
+document.querySelectorAll('.shots a').forEach((a) => a.addEventListener('click', (e) => {
+  e.preventDefault();
+  const img = zoom.querySelector('img');
+  img.src = a.href;
+  img.alt = a.querySelector('img').alt;
+  zoom.showModal();
+}));
+zoom.addEventListener('click', () => zoom.close());
+</script>
 </body>
 </html>
