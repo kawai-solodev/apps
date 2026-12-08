@@ -40,3 +40,5 @@ footer { text-align:center; color:var(--sub); font-size:12px; padding-top:24px; 
 .zoom { padding:0; border:0; background:transparent; max-width:none; max-height:none; cursor:zoom-out; }
 .zoom img { display:block; max-width:94vw; max-height:92vh; border-radius:12px; }
 .zoom::backdrop { background:rgba(16,24,20,.8); }
+.zoom, .zoom:focus, .zoom:focus-visible { outline:none; }
+.shots a, .zoom { -webkit-tap-highlight-color:transparent; }

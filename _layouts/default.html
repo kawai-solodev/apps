@@ -40,6 +40,8 @@ document.querySelectorAll('.shots a').forEach((a) => a.addEventListener('click',
   zoom.showModal();
 }));
 zoom.addEventListener('click', () => zoom.close());
+// 閉じたあと、元の画像に選択の枠（青い縁）が残らないようにする
+zoom.addEventListener('close', () => requestAnimationFrame(() => document.activeElement.blur()));
 </script>
 </body>
 </html>
