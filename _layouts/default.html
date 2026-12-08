@@ -29,7 +29,7 @@
 {{ content }}
 </main>
 <footer class="wrap">© YUKI KAWAI</footer>
-<dialog class="zoom">
+<dialog class="zoom" tabindex="-1">
 <img src="" alt="">
 <button type="button" class="prev" aria-label="前の画像">‹</button>
 <button type="button" class="next" aria-label="次の画像">›</button>
@@ -50,6 +50,7 @@ links.forEach((a, i) => a.addEventListener('click', (e) => {
   e.preventDefault();
   show(i);
   zoom.showModal();
+  zoom.focus(); // 開いた直後に「前へ」ボタンが選ばれて青い縁が出ないようにする
 }));
 zoom.addEventListener('click', (e) => {
   if (e.target.closest('.prev')) show(current - 1);
