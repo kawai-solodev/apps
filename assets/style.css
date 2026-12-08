@@ -35,3 +35,4 @@ footer { text-align:center; color:var(--sub); font-size:12px; padding-top:24px; 
 .top .card { background:linear-gradient(#00a04a, #00873c); color:#fff; }
 .top .card a { color:#fff; }
 .appname img { box-shadow:0 2px 8px rgba(0,0,0,.25); }
+.appname img { width:44px; height:44px; border:2px solid #fff; border-radius:11px; }
