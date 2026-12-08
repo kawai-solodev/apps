@@ -42,3 +42,10 @@ footer { text-align:center; color:var(--sub); font-size:12px; padding-top:24px; 
 .zoom::backdrop { background:rgba(16,24,20,.8); }
 .zoom, .zoom:focus, .zoom:focus-visible { outline:none; }
 .shots a, .zoom { -webkit-tap-highlight-color:transparent; }
+.zoom[open] { position:fixed; inset:0; width:100%; height:100%; margin:0; display:flex; align-items:center; justify-content:center; }
+.zoom img { max-height:88vh; }
+.zoom button { position:absolute; top:50%; transform:translateY(-50%); width:44px; height:44px; padding:0 0 4px; border:0; border-radius:50%; background:rgba(255,255,255,.92); color:var(--primary); font-size:30px; line-height:1; cursor:pointer; box-shadow:0 2px 8px rgba(0,0,0,.3); -webkit-tap-highlight-color:transparent; }
+.zoom .prev { left:8px; }
+.zoom .next { right:8px; }
+.zoom button:focus:not(:focus-visible) { outline:none; }
+.zoom .count { position:absolute; bottom:0; margin:0 0 6px; color:#fff; font-size:13px; }

@@ -29,17 +29,45 @@
 {{ content }}
 </main>
 <footer class="wrap">© YUKI KAWAI</footer>
-<dialog class="zoom"><img src="" alt=""></dialog>
+<dialog class="zoom">
+<img src="" alt="">
+<button type="button" class="prev" aria-label="前の画像">‹</button>
+<button type="button" class="next" aria-label="次の画像">›</button>
+<p class="count"></p>
+</dialog>
 <script>
 const zoom = document.querySelector('.zoom');
-document.querySelectorAll('.shots a').forEach((a) => a.addEventListener('click', (e) => {
-  e.preventDefault();
+const links = [...document.querySelectorAll('.shots a')];
+let current = 0;
+const show = (i) => {
+  current = (i + links.length) % links.length;
   const img = zoom.querySelector('img');
-  img.src = a.href;
-  img.alt = a.querySelector('img').alt;
+  img.src = links[current].href;
+  img.alt = links[current].querySelector('img').alt;
+  zoom.querySelector('.count').textContent = `${current + 1} / ${links.length}`;
+};
+links.forEach((a, i) => a.addEventListener('click', (e) => {
+  e.preventDefault();
+  show(i);
   zoom.showModal();
 }));
-zoom.addEventListener('click', () => zoom.close());
+zoom.addEventListener('click', (e) => {
+  if (e.target.closest('.prev')) show(current - 1);
+  else if (e.target.closest('.next')) show(current + 1);
+  else zoom.close();
+});
+zoom.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowLeft') show(current - 1);
+  if (e.key === 'ArrowRight') show(current + 1);
+});
+// 左右になぞっても移れるようにする
+let startX = null;
+zoom.addEventListener('touchstart', (e) => { startX = e.touches.length === 1 ? e.touches[0].clientX : null; }, { passive: true });
+zoom.addEventListener('touchend', (e) => {
+  if (startX === null) return;
+  const dx = e.changedTouches[0].clientX - startX;
+  if (Math.abs(dx) > 40) { e.preventDefault(); show(current + (dx < 0 ? 1 : -1)); }
+});
 // 閉じたあと、元の画像に選択の枠（青い縁）が残らないようにする
 zoom.addEventListener('close', () => requestAnimationFrame(() => document.activeElement.blur()));
 </script>
