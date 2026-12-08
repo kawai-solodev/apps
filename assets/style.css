@@ -32,3 +32,6 @@ footer { text-align:center; color:var(--sub); font-size:12px; padding-top:24px; 
 .card a { margin-right:14px; display:inline-block; }
 .card a.appname { display:flex; align-items:center; gap:10px; margin:0; font-weight:700; font-size:18px; text-decoration:none; }
 .appname img { border-radius:9px; }
+.top .card { background:linear-gradient(#00a04a, #00873c); color:#fff; }
+.top .card a { color:#fff; }
+.appname img { box-shadow:0 2px 8px rgba(0,0,0,.25); }
