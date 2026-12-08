@@ -31,3 +31,5 @@ footer { text-align:center; color:var(--sub); font-size:12px; padding-top:24px; 
 .card strong { display:block; color:var(--primary); }
 .card a { margin-right:14px; display:inline-block; }
 .top header { display:none; }
+.card a.appname { display:flex; align-items:center; gap:10px; margin:0; font-weight:700; font-size:18px; text-decoration:none; }
+.appname img { border-radius:9px; }
